@@ -2,9 +2,9 @@
 
 Bir cadde videosunda yürüyen insanları **HOG (Histogram of Oriented Gradients) + SVM** ile tespit eden, her kişiye bir ID verip takip eden ve ekrandaki kırmızı çizgiyi geçen kişileri sayan bir OpenCV projesi.
 
-![Programın çalışırken kısa önizlemesi](onizleme.gif)
+![Programın örnek video üzerindeki sonucu](onizleme.gif)
 
-**[Örnek sonuç videosunun tamamını izle](ornek_sonuc.mp4)** (80 saniye)
+Yukarıda örnek sonuç videosunun tamamı 2 kat hızlı oynar. **[Orijinal videoyu indir](https://github.com/alihaydar07/OpenCV-Yaya-Sayaci/raw/main/ornek_sonuc.mp4)** (80 saniye, 3 MB)
 
 ## Projenin amacı
 
